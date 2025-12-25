@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Notes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Notes</h1>
+        <div class="email-container">
+            <label for="user-email">Enter your email to load/view your notes:</label>
+            <input type="email" id="user-email" placeholder="example@email.com">
+            <button id="load-notes">Load Notes</button>
+        </div>
+        <div class="toggle-container">
+            <button id="theme-toggle">Toggle Dark Mode</button>
+            <button id="submit-toggle">Submit Notes</button>
+        </div>
+        <div class="submit-form" id="submit-form" style="display: none;">
+            <h2>Submit Your Notes</h2>
+            <form id="note-form">
+                <label for="submit-email">Email:</label>
+                <input type="email" id="submit-email" required>
+                
+                <label for="submit-subject">Subject:</label>
+                <select id="submit-subject" required>
+                    <option value="Python Programming">Python Programming</option>
+                    <option value="Engineering Mathematics – I">Engineering Mathematics – I</option>
+                </select>
+                
+                <label for="submit-chapter">Chapter (e.g., Chapter 3: New Topic):</label>
+                <input type="text" id="submit-chapter" placeholder="Chapter 3: New Topic" required>
+                
+                <label for="submit-type">Note Type:</label>
+                <select id="submit-type" required>
+                    <option value="heading">Heading</option>
+                    <option value="text">Text</option>
+                    <option value="bullet">Bullet</option>
+                    <option value="code">Code</option>
+                </select>
+                
+                <label for="submit-content">Content:</label>
+                <textarea id="submit-content" rows="5" placeholder="Enter your note here..." required></textarea>
+                
+                <button type="submit">Submit Note</button>
+            </form>
+        </div>
+        <div class="search-container">
+            <input type="text" id="search" placeholder="Search notes...">
+        </div>
+        <div class="tabs">
+            <button class="tab-button active" data-subject="Python Programming">Python Programming</button>
+            <button class="tab-button" data-subject="Engineering Mathematics – I">Engineering Mathematics – I</button>
+        </div>
+        <div class="notes" id="notes-display">
+            <!-- Notes will be dynamically inserted here -->
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

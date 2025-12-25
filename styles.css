@@ -1,0 +1,203 @@
+/* Basic reset and body styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+    transition: background-color 0.3s, color 0.3s;
+}
+body.dark-mode {
+    background-color: #333;
+    color: #f4f4f4;
+}
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+/* Email input */
+.email-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.email-container input {
+    padding: 10px;
+    margin: 0 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 200px;
+}
+body.dark-mode .email-container input {
+    background-color: #555;
+    color: #f4f4f4;
+    border-color: #777;
+}
+.email-container button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/* Submit form */
+.submit-form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+body.dark-mode .submit-form {
+    background-color: #444;
+    color: #f4f4f4;
+}
+.submit-form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+.submit-form input, .submit-form select, .submit-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+body.dark-mode .submit-form input, body.dark-mode .submit-form select, body.dark-mode .submit-form textarea {
+    background-color: #555;
+    color: #f4f4f4;
+    border-color: #777;
+}
+.submit-form button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/* Toggle buttons */
+.toggle-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+#theme-toggle, #submit-toggle {
+    padding: 10px 20px;
+    background-color: #ddd;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 0 5px;
+}
+body.dark-mode #theme-toggle, body.dark-mode #submit-toggle {
+    background-color: #555;
+    color: #f4f4f4;
+}
+/* Tabs for subjects */
+.tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.tab-button {
+    background-color: #ddd;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin: 0 5px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+body.dark-mode .tab-button {
+    background-color: #555;
+    color: #f4f4f4;
+}
+.tab-button.active {
+    background-color: #4CAF50;
+    color: white;
+}
+body.dark-mode .tab-button.active {
+    background-color: #4CAF50;
+}
+/* Search bar */
+.search-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+#search {
+    padding: 10px;
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+body.dark-mode #search {
+    background-color: #555;
+    color: #f4f4f4;
+    border-color: #777;
+}
+/* Notes display */
+.notes {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+body.dark-mode .notes {
+    background-color: #444;
+    color: #f4f4f4;
+}
+.note-item {
+    margin-bottom: 15px;
+}
+.note-heading {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.note-text {
+    margin-bottom: 10px;
+}
+.note-code {
+    background-color: #f4f4f4;
+    padding: 10px;
+    border-left: 5px solid #4CAF50;
+    font-family: 'Courier New', monospace;
+    overflow-x: auto;
+}
+body.dark-mode .note-code {
+    background-color: #555;
+    color: #f4f4f4;
+}
+/* Responsive design */
+@media (max-width: 600px) {
+    .tabs {
+        flex-direction: column;
+    }
+    .tab-button {
+        margin: 5px 0;
+    }
+    .container {
+        padding: 10px;
+    }
+    .email-container input {
+        width: 150px;
+    }
+    .toggle-container {
+        flex-direction: column;
+    }
+    #theme-toggle, #submit-toggle {
+        margin: 5px 0;
+    }
+}
